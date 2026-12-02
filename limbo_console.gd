@@ -274,7 +274,7 @@ func print_boxed(p_line: String) -> void:
 func print_line(p_line: String, p_stdout: bool = _options.print_to_stdout) -> void:
 	if _silent:
 		return
-	_output.text += p_line + "\n"
+	_output.append_text(p_line + "\n")
 	if p_stdout:
 		print(Util.bbcode_strip(p_line))
 
